@@ -1,0 +1,83 @@
+body {
+    background: radial-gradient(circle,rgba(0, 212, 255, 1) 0%, rgba(9, 9, 121, 1) 75%, rgba(2, 0, 36, 1) 100%);
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+section {
+    position: relative;
+    top: 50.25px;
+    height: 90vh;
+    margin: 3% 0;
+    display: grid;
+    justify-items: center;
+    align-items: center;
+}
+
+button {
+    margin: 1em;
+}
+
+header {
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    width: -webkit-fill-available;
+    background-color: black;
+}
+
+ul {
+    position: inherit;
+    width: 50vw;
+    max-width: 400px;
+    border-right: solid grey 2px;
+    background-color: gainsboro;
+    margin: 0;
+    padding: 0;
+}
+
+li {
+    display: block;
+    padding: 0.5em 1em;
+    border-bottom: solid grey 2px;
+}
+
+.card {
+    width: 40vw;
+    max-width: 350px;
+    padding: 2.5%;
+    background: linear-gradient(0deg,rgba(42, 108, 155, 1) 0%, rgba(87, 199, 133, 1) 75%, rgba(193, 237, 83, 1) 100%);
+    border: solid 2px black;
+    border-radius: 16px;
+    transition: all 0.5s;
+    backdrop-filter: blur(16px) saturate(150%);
+}
+
+img {
+    aspect-ratio: 3 / 2;
+    width: -webkit-fill-available;
+    border-radius: 8px;
+}
+
+p, h1 {
+    text-align: center;
+    transition: font-size 0.4s;
+}
+
+@media (max-width: 768px) {
+    .card {
+        background: linear-gradient(180deg,rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 80%, rgba(252, 157, 69, 1) 100%);
+        border-color: red;
+    }
+
+    h1 {
+        font-size: large;
+        color: lightgray;
+    }
+
+    p {
+        font-size: small;
+        color: lightgray;
+    }
+}

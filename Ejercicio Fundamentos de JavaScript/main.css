@@ -1,0 +1,29 @@
+body {
+    display: grid;
+    justify-items: center;
+    padding: 1em;
+}
+
+main {
+    display: flex;
+    justify-content: space-between;
+}
+
+section {
+ margin: 2vh 1vw;
+}
+
+h2 {
+    text-align: center;
+}
+
+button {
+    padding: .5em;
+    margin: 0 .5vw;
+}
+
+article {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
